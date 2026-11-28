@@ -1,5 +1,5 @@
 {
-  "version": "0.5.1",
-  "apk": "https://github.com/fk-M/shiguang-butler/releases/download/v0.5.1/ShiguangButler-Android-0.5.1.apk",
-  "notes": "新增隐私政策与反馈答疑页面；待办页移除左上角菜单，移动端四象限支持整屏滑动切换；齐鲁综测无材料成果暂按 0 分并可补传重算，身心成果取单次最高；德育 60 分即合格；更新反馈答疑表链接。"
+  "version": "0.5.3",
+  "apk": "https://github.com/fk-M/shiguang-butler/releases/download/v0.5.3/ShiguangButler-Android-0.5.3.apk",
+  "notes": "待办页新增平板横屏与电脑双栏（列表+详情）；鸿蒙适配 2in1 电脑，支持全屏/分屏/悬浮窗口；安卓支持手机+平板；统一 v3 应用图标。"
 }
