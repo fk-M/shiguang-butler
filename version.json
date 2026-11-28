@@ -1,5 +1,5 @@
 {
-  "version": "0.5.3",
-  "apk": "https://github.com/fk-M/shiguang-butler/releases/download/v0.5.3/ShiguangButler-Android-0.5.3.apk",
-  "notes": "待办页新增平板横屏与电脑双栏（列表+详情）；鸿蒙适配 2in1 电脑，支持全屏/分屏/悬浮窗口；安卓支持手机+平板；统一 v3 应用图标。"
+  "version": "0.5.4",
+  "apk": "https://github.com/fk-M/shiguang-butler/releases/download/v0.5.4/ShiguangButler-Android-0.5.4.apk",
+  "notes": "安卓与鸿蒙全面沉浸式：状态栏、手势条透明，背景铺满全屏，内容避开系统安全区；支持手机/平板/2in1。"
 }
